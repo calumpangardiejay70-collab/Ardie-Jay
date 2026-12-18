@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Your Name</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="one-page">
+  <div class="bg-orbs" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="#home">Ardie "10 P.M. Yearner" Calumpang</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="page-block" id="home">
+      <section class="hero">
+      <div>
+        <h1>Hi there. I'm Ardie Jay</h1>
+        <p class="lead">Welcome to my first portfolio! I'm a first-year IT student with a growing passion for technology, coding, and digital creativity. I'm currently learning HTML, CSS, and Java, and I enjoy turning ideas into working projects. My goal is to become a skilled developer who can create useful and creative digital solutions.</p>
+        <a class="button" href="#about">Read about me</a>
+      </div>
+      <div class="profile-container">
+        <img class="profile-photo" src="images/profile.jpg" alt="Portrait of Ardie Jay">
+      </div>
+    </section>
+
+    <section>
+      <h2>Explore this site</h2>
+      <ul>
+        <li><a href="#about">About Me</a>: my background, education, and career goals</li>
+        <li><a href="#gallery">Gallery</a>: pictures and places I love</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Find me online</h2>
+      <p>● To know more about me or if you wanna be friend with me, check out my Social Media accounts:</p>
+      <a href="https://www.facebook.com/ItzRdjay" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/ardih_shwz?dmpr=MTUxcGRyOXo3bXdtNw==" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@rdjayyyyy?_r=1&_t=ZS-9CKLswfl2XZ" target="_blank" rel="noopener">TikTok (I posting banger videos)</a>
+    </section>
+    </div>
+
+    <div class="page-block" id="about">
+      <h1>About Me</h1>
+
+    <section class="split">
+      <div>
+        <h2>Background</h2>
+        <p>My name is Ardie Jay Calumpang, 22 years old. I was born in Pasig City and now live in Nantangalan, Pozorrubio, Pangasinan. I am a first-year Information Technology student, currently learning HTML, CSS, and Java. In my free time, I enjoy playing games, reading manga and novels, and watching anime.</p>
+        <p>I have always been a consistent academic achiever. At Nantangalan National High School, I served as Editor-in-Chief in journalism and as Royal Guard Captain last year. I was also an SSLG officer and a CIC officer. These roles taught me leadership, responsibility, and teamwork, and I carry them with me as I pursue my goals in the IT field.</p>
+      </div>
+      <div class="profile-container">
+        <img class="profile-photo" src="images/profile.jpg" alt="Portrait of Ardie Jay">
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <ul>
+        <li><strong>College or University:</strong> Currently enrolled at Urdaneta City University taking Bachelor of Science in Information Technology</li>
+        <li><strong>Senior High School:</strong> Graduated from: Nantangalan National High School</li>
+        <li><strong>Elementary and Junior High:</strong> Graduated from: Nantangalan Elementary School and Nantangalan Junior High School</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML5, CSS, and Java</li>
+        <li>Designing</li>
+        <li>Problem Solving</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Career goals</h2>
+      <ol>
+        <li>Short-term goal: My goal is to create a website where I can showcase my skills and projects</li>
+        <li>Mid-term goal: When I graduate, I want to work as a web developer and earn a good income having a stable career</li>
+        <li>Long-term goal: I want to become a successful web developer and contribute to the growth of the IT industry</li>
+        <li>Additional goal: I want to travel in every country and experience different places and cultures</li>
+      </ol>
+      <p>See the places and things that inspire me in the <a href="#gallery">Gallery</a>.</p>
+    </section>
+    </div>
+
+    <div class="page-block" id="gallery">
+      <h1>Gallery</h1>
+    <p>Pictures from my life:)</p>
+
+    <nav class="gallery-nav" aria-label="Gallery categories">
+      <ul>
+        <li><a href="#friends">Friends</a></li>
+        <li><a href="#school">School Achievements</a></li>
+        <li><a href="#placesthatilove">Places I Love</a></li>
+      </ul>
+    </nav>
+
+    <section class="gallery-section" id="friends">
+      <h2>Friends</h2>
+      <p class="category-note">The people I study, work, and have fun with.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button" class="photo-btn" popovertarget="pv-friends-1" aria-label="View larger: Adventure with friends">
+            <img src="images/gallery/thumbs/friends-1.jpg" alt="Three friends taking a selfie in front of a rock wall" loading="lazy">
+          </button>
+          <figcaption>Adventure with friends</figcaption>
+          <div popover id="pv-friends-1" class="lightbox" role="dialog" aria-label="Photo preview: Adventure with friends">
+            <img src="images/gallery/friends-1.jpg" alt="Three friends taking a selfie in front of a rock wall" width="1600" height="1200" loading="lazy">
+            <p>Adventure with friends</p>
+            <button type="button" class="close" popovertarget="pv-friends-1" popovertargetaction="hide" aria-label="Close preview">&times;</button>
+          </div>
+        </figure>
+        <figure>
+          <button type="button" class="photo-btn" popovertarget="pv-friends-2" aria-label="View larger: Classmates and teacher">
+            <img src="images/gallery/thumbs/friends-2.jpg" alt="Students and a teacher posing together in the school covered court" loading="lazy">
+          </button>
+          <figcaption>Classmates and teacher</figcaption>
+          <div popover id="pv-friends-2" class="lightbox" role="dialog" aria-label="Photo preview: Classmates and teacher">
+            <img src="images/gallery/friends-2.jpg" alt="Students and a teacher posing together in the school covered court" width="1600" height="1200" loading="lazy">
+            <p>Classmates and teacher</p>
+            <button type="button" class="close" popovertarget="pv-friends-2" popovertargetaction="hide" aria-label="Close preview">&times;</button>
+          </div>
+        </figure>
+        <figure>
+          <button type="button" class="photo-btn" popovertarget="pv-friends-3" aria-label="View larger: Meal with friends">
+            <img src="images/gallery/thumbs/friends-3.jpg" alt="Five friends smiling around a table at a fast-food restaurant" loading="lazy">
+          </button>
+          <figcaption>Meal with friends</figcaption>
+          <div popover id="pv-friends-3" class="lightbox" role="dialog" aria-label="Photo preview: Meal with friends">
+            <img src="images/gallery/friends-3.jpg" alt="Five friends smiling around a table at a fast-food restaurant" width="1600" height="1200" loading="lazy">
+            <p>Meal with friends</p>
+            <button type="button" class="close" popovertarget="pv-friends-3" popovertargetaction="hide" aria-label="Close preview">&times;</button>
+          </div>
+        </figure>
+        <figure>
+          <button type="button" class="photo-btn" popovertarget="pv-friends-4" aria-label="View larger: Group photo at school">
+            <img src="images/gallery/thumbs/friends-4.jpg" alt="Large group of students and a teacher posing in the school covered court" loading="lazy">
+          </button>
+          <figcaption>Group photo at school</figcaption>
+          <div popover id="pv-friends-4" class="lightbox" role="dialog" aria-label="Photo preview: Group photo at school">
+            <img src="images/gallery/friends-4.jpg" alt="Large group of students and a teacher posing in the school covered court" width="1200" height="1600" loading="lazy">
+            <p>Group photo at school</p>
+            <button type="button" class="close" popovertarget="pv-friends-4" popovertargetaction="hide" aria-label="Close preview">&times;</button>
+          </div>
+        </figure>
+        <figure>
+          <button type="button" class="photo-btn" popovertarget="pv-friends-5" aria-label="View larger: Group selfie with classmates">
+            <img src="images/gallery/thumbs/friends-5.jpg" alt="Group of female students taking a group selfie at school" loading="lazy">
+          </button>
+          <figcaption>Group selfie with classmates</figcaption>
+          <div popover id="pv-friends-5" class="lightbox" role="dialog" aria-label="Photo preview: Group selfie with classmates">
+            <img src="images/gallery/friends-5.jpg" alt="Group of female students taking a group selfie at school" width="1200" height="1600" loading="lazy">
+            <p>Group selfie with classmates</p>
+            <button type="button" class="close" popovertarget="pv-friends-5" popovertargetaction="hide" aria-label="Close preview">&times;</button>
+          </div>
+        </figure>
+        <figure>
+          <button type="button" class="photo-btn" popovertarget="pv-friends-6" aria-label="View larger: Classroom celebration">
+            <img src="images/gallery/thumbs/friends-6.jpg" alt="Class group photo around a cake in the classroom" loading="lazy">
+          </button>
+          <figcaption>Classroom celebration</figcaption>
+          <div popover id="pv-friends-6" class="lightbox" role="dialog" aria-label="Photo preview: Classroom celebration">
+            <img src="images/gallery/friends-6.jpg" alt="Class group photo around a cake in the classroom" width="1600" height="1200" loading="lazy">
+            <p>Classroom celebration</p>
+            <button type="button" class="close" popovertarget="pv-friends-6" popovertargetaction="hide" aria-label="Close preview">&times;</button>
+          </div>
+        </figure>
+        <figure>
+          <button type="button" class="photo-btn" popovertarget="pv-friends-7" aria-label="View larger: Ride together">
+            <img src="images/gallery/thumbs/friends-7.jpg" alt="Friends and classmates smiling together inside a vehicle" loading="lazy">
+          </button>
+          <figcaption>Ride together</figcaption>
+          <div popover id="pv-friends-7" class="lightbox" role="dialog" aria-label="Photo preview: Ride together">
+            <img src="images/gallery/friends-7.jpg" alt="Friends and classmates smiling together inside a vehicle" width="1600" height="1200" loading="lazy">
+            <p>Ride together</p>
+            <button type="button" class="close" popovertarget="pv-friends-7" popovertargetaction="hide" aria-label="Close preview">&times;</button>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="school">
+      <h2>School Achievements</h2>
+      <p class="category-note">Awards, certificates, and moments I am proud of.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button" class="photo-btn" popovertarget="pv-school-1" aria-label="View larger: Graduation day">
+            <img src="images/gallery/thumbs/school-1.jpg" alt="Graduate wearing a sash and medals with three men on the graduation stage" loading="lazy">
+          </button>
+          <figcaption>Graduation day</figcaption>
+          <div popover id="pv-school-1" class="lightbox" role="dialog" aria-label="Photo preview: Graduation day">
+            <img src="images/gallery/school-1.jpg" alt="Graduate wearing a sash and medals with three men on the graduation stage" width="1200" height="1600" loading="lazy">
+            <p>Graduation day</p>
+            <button type="button" class="close" popovertarget="pv-school-1" popovertargetaction="hide" aria-label="Close preview">&times;</button>
+          </div>
+        </figure>
+        <figure>
+          <button type="button" class="photo-btn" popovertarget="pv-school-2" aria-label="View larger: SSLG officers">
+            <img src="images/gallery/thumbs/school-2.jpg" alt="Eleven students in green berets and sashes standing in a row on a stage" loading="lazy">
+          </button>
+          <figcaption>SSLG officers</figcaption>
+          <div popover id="pv-school-2" class="lightbox" role="dialog" aria-label="Photo preview: SSLG officers">
+            <img src="images/gallery/school-2.jpg" alt="Eleven students in green berets and sashes standing in a row on a stage" width="1350" height="900" loading="lazy">
+            <p>SSLG officers</p>
+            <button type="button" class="close" popovertarget="pv-school-2" popovertargetaction="hide" aria-label="Close preview">&times;</button>
+          </div>
+        </figure>
+        <figure>
+          <button type="button" class="photo-btn" popovertarget="pv-school-3" aria-label="View larger: Medals and diploma">
+            <img src="images/gallery/thumbs/school-3.jpg" alt="Four medals resting on a framed Senior High School diploma" loading="lazy">
+          </button>
+          <figcaption>Medals and diploma</figcaption>
+          <div popover id="pv-school-3" class="lightbox" role="dialog" aria-label="Photo preview: Medals and diploma">
+            <img src="images/gallery/school-3.jpg" alt="Four medals resting on a framed Senior High School diploma" width="1200" height="1600" loading="lazy">
+            <p>Medals and diploma</p>
+            <button type="button" class="close" popovertarget="pv-school-3" popovertargetaction="hide" aria-label="Close preview">&times;</button>
+          </div>
+        </figure>
+        <figure>
+          <button type="button" class="photo-btn" popovertarget="pv-school-4" aria-label="View larger: Graduates with teachers">
+            <img src="images/gallery/thumbs/school-4.jpg" alt="Graduates wearing sashes posing with two teachers outdoors" loading="lazy">
+          </button>
+          <figcaption>Graduates with teachers</figcaption>
+          <div popover id="pv-school-4" class="lightbox" role="dialog" aria-label="Photo preview: Graduates with teachers">
+            <img src="images/gallery/school-4.jpg" alt="Graduates wearing sashes posing with two teachers outdoors" width="1600" height="1200" loading="lazy">
+            <p>Graduates with teachers</p>
+            <button type="button" class="close" popovertarget="pv-school-4" popovertargetaction="hide" aria-label="Close preview">&times;</button>
+          </div>
+        </figure>
+        <figure>
+          <button type="button" class="photo-btn" popovertarget="pv-school-5" aria-label="View larger: Graduation stage">
+            <img src="images/gallery/thumbs/school-5.jpg" alt="Graduates and teachers posing in front of the graduation banner" loading="lazy">
+          </button>
+          <figcaption>Graduation stage</figcaption>
+          <div popover id="pv-school-5" class="lightbox" role="dialog" aria-label="Photo preview: Graduation stage">
+            <img src="images/gallery/school-5.jpg" alt="Graduates and teachers posing in front of the graduation banner" width="1200" height="1600" loading="lazy">
+            <p>Graduation stage</p>
+            <button type="button" class="close" popovertarget="pv-school-5" popovertargetaction="hide" aria-label="Close preview">&times;</button>
+          </div>
+        </figure>
+        <figure>
+          <button type="button" class="photo-btn" popovertarget="pv-school-6" aria-label="View larger: Graduation celebration">
+            <img src="images/gallery/thumbs/school-6.jpg" alt="Two graduates and a teacher showing peace signs in front of the graduation banner" loading="lazy">
+          </button>
+          <figcaption>Graduation celebration</figcaption>
+          <div popover id="pv-school-6" class="lightbox" role="dialog" aria-label="Photo preview: Graduation celebration">
+            <img src="images/gallery/school-6.jpg" alt="Two graduates and a teacher showing peace signs in front of the graduation banner" width="1200" height="1600" loading="lazy">
+            <p>Graduation celebration</p>
+            <button type="button" class="close" popovertarget="pv-school-6" popovertargetaction="hide" aria-label="Close preview">&times;</button>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="placesthatilove">
+      <h2>Places I Love</h2>
+      <p class="category-note">Beautiful locations that I have visited or want to visit.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button" class="photo-btn" popovertarget="pv-places-1" aria-label="View larger: Castle in cherry blossom season">
+            <img src="images/gallery/thumbs/places-1.jpg" alt="White Japanese castle framed by pink cherry blossoms under a blue sky" loading="lazy">
+          </button>
+          <figcaption>Castle in cherry blossom season</figcaption>
+          <div popover id="pv-places-1" class="lightbox" role="dialog" aria-label="Photo preview: Castle in cherry blossom season">
+            <img src="images/gallery/places-1.jpg" alt="White Japanese castle framed by pink cherry blossoms under a blue sky" width="547" height="365" loading="lazy">
+            <p>Castle in cherry blossom season</p>
+            <button type="button" class="close" popovertarget="pv-places-1" popovertargetaction="hide" aria-label="Close preview">&times;</button>
+          </div>
+        </figure>
+        <figure>
+          <button type="button" class="photo-btn" popovertarget="pv-places-2" aria-label="View larger: Castle, blossoms, and mountain">
+            <img src="images/gallery/thumbs/places-2.jpg" alt="Japanese castle with green roofs behind cherry blossoms, with a mountain in the distance" loading="lazy">
+          </button>
+          <figcaption>Castle, blossoms, and mountain</figcaption>
+          <div popover id="pv-places-2" class="lightbox" role="dialog" aria-label="Photo preview: Castle, blossoms, and mountain">
+            <img src="images/gallery/places-2.jpg" alt="Japanese castle with green roofs behind cherry blossoms, with a mountain in the distance" width="480" height="359" loading="lazy">
+            <p>Castle, blossoms, and mountain</p>
+            <button type="button" class="close" popovertarget="pv-places-2" popovertargetaction="hide" aria-label="Close preview">&times;</button>
+          </div>
+        </figure>
+        <figure>
+          <button type="button" class="photo-btn" popovertarget="pv-places-3" aria-label="View larger: White sand beach">
+            <img src="images/gallery/thumbs/places-3.jpg" alt="Aerial view of a white sand beach with turquoise water and palm trees" loading="lazy">
+          </button>
+          <figcaption>White sand beach</figcaption>
+          <div popover id="pv-places-3" class="lightbox" role="dialog" aria-label="Photo preview: White sand beach">
+            <img src="images/gallery/places-3.jpg" alt="Aerial view of a white sand beach with turquoise water and palm trees" width="246" height="164" loading="lazy">
+            <p>White sand beach</p>
+            <button type="button" class="close" popovertarget="pv-places-3" popovertargetaction="hide" aria-label="Close preview">&times;</button>
+          </div>
+        </figure>
+        <figure>
+          <button type="button" class="photo-btn" popovertarget="pv-places-4" aria-label="View larger: Island lagoon">
+            <img src="images/gallery/thumbs/places-4.jpg" alt="Turquoise lagoon surrounded by rocky limestone islands" loading="lazy">
+          </button>
+          <figcaption>Island lagoon</figcaption>
+          <div popover id="pv-places-4" class="lightbox" role="dialog" aria-label="Photo preview: Island lagoon">
+            <img src="images/gallery/places-4.jpg" alt="Turquoise lagoon surrounded by rocky limestone islands" width="515" height="388" loading="lazy">
+            <p>Island lagoon</p>
+            <button type="button" class="close" popovertarget="pv-places-4" popovertargetaction="hide" aria-label="Close preview">&times;</button>
+          </div>
+        </figure>
+      </div>
+    </section>
+    </div>
+
+    <div class="page-block" id="quote">
+      <section class="quote-section">
+        <blockquote>
+          <p>The art of not being ready and not doing it anyways will take you so far.</p>
+        </blockquote>
+        <p class="quote-by">&mdash; Loko ang korni HAHAHAHAHAHHAH</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Ardie "10 P.M. Yearner" Calumpang. Built with HTML and CSS.</p>
+    </div>
+  </footer>
+</body>
+</html>
